@@ -1,5 +1,3 @@
-# 3. Análisis de Quorum Slices
-
 Uno de los elementos más importantes del SCP es el concepto de quorum y quorum slices.
 
 ## 3.1 ¿Qué es un Quorum?
