@@ -8,7 +8,7 @@ Fecha: Marzo 2025
 
 ---
 
-## Tabla de Contenidos
+## Índice
 
 1. [Introducción](1-Introduccion)
 2. [Fundamentos del SCP](2-Fundamentos-SCP)
