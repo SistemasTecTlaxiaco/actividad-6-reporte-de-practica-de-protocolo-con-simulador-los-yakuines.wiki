@@ -1,5 +1,3 @@
-# 2. Fundamentos del SCP
-
 El funcionamiento del SCP se basa en cuatro pilares fundamentales que permiten que el protocolo alcance consenso de forma segura y eficiente.
 
 ## 2.1 Control Descentralizado
